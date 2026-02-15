@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guaranteed-roofing-remodeling.siteflip.dev/sitemap.xml
